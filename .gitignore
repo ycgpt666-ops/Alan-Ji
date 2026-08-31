@@ -1,0 +1,7 @@
+node_modules/
+data/
+_media_inspect/
+.env
+.DS_Store
+Thumbs.db
+npm-debug.log*
